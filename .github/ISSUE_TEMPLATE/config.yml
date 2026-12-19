@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 질문과 세션 기록
+    url: https://github.com/ai-makers-community/vibe-mogakco/discussions
+    about: 질문과 작업 기록은 Discussions에 남겨 주세요. 개인정보, 신고 내용, 단톡방 초대 링크는 게시하지 마세요.
