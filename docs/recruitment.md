@@ -6,7 +6,7 @@ Google Forms는 `scripts/create_application_form.gs`를 Google Apps Script에서
 
 ## 모집 공고문 초안
 
-아래 글은 단톡방, 학교 커뮤니티, SNS에 올릴 공고문의 초안입니다. 대괄호로 표시한 부분은 확정한 뒤 채웁니다.
+아래 글은 단톡방, 학교 커뮤니티, SNS에 올릴 공고문의 초안입니다. 지원서 링크와 마감일은 2026-12-20에 게시한 지원서 폼의 값입니다.
 
 ```text
 [모집] 바이브 모각코 2026 겨울 기수
@@ -35,11 +35,12 @@ GitHub 계정, 화면 공유가 가능한 컴퓨터, 본인이 고른 AI 코딩 
 필수 출석 16회 중 12회 이상 출석 + 마지막 주 온라인 데모데이 발표
 
 ■ 지원
-[지원서 링크] / 마감 [날짜와 시각]
-선발 결과는 [날짜]에 지원서에 적은 이메일로 알려 드립니다.
+https://docs.google.com/forms/d/e/1FAIpQLSfNmLLdZTxF2zQ8SC7frGcAGvfwXH46T8RoF6H27-bTjMqvZA/viewform
+마감 2026-12-26(토) 23:59
+선발 결과는 2026-12-27(일)에 지원서에 적은 이메일로 알려 드립니다.
 
 ■ 자세한 안내
-https://github.com/ai-makers-community/vibe-mogakco
+https://ai-makers-community.github.io/vibe-mogakco/
 
 운영: AMC (AI Makers Community)
 ```
