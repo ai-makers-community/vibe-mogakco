@@ -23,6 +23,8 @@
 
 `site/index.html`은 GitHub Pages로 게시하는 소개와 지원 안내 페이지다. `main`에 병합하면 `.github/workflows/pages.yml`이 `site/` 폴더를 배포한다. 페이지에 적는 대상, 일정, 수료 기준은 `docs/program.md`와 `cohorts/<기수>/README.md`의 값과 같아야 하므로, 그 문서를 고치면 페이지도 함께 고친다. 페이지는 외부 글꼴, 스크립트, 추적 도구를 불러오지 않는다. 디자인은 AMC 홈페이지(`../website`)의 색상을 따른다.
 
+링크 미리보기 이미지는 `site/assets/og.jpg`(1200×630)다. 배경 일러스트 `site/assets/og-illustration.png`는 Codex의 ImageGen으로 만들었고 글자가 없다. 제목 글자는 `scripts/og-template.html`을 Chrome 헤드리스 모드로 1200×630 크기로 캡처해 합성한다. 문구를 바꾸려면 이 템플릿을 고쳐 다시 캡처한다.
+
 ## 검사
 
 변경 후 다음 명령을 실행한다. 로컬 링크, 금지된 형식(오픈채팅 링크, 토큰), 커밋 이메일을 검사한다. 이 검사는 실명이나 출석 정보를 찾지 못하므로 사람의 확인을 대신하지 않는다.
