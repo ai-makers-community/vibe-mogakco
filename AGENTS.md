@@ -1,11 +1,11 @@
 # AGENTS.md — vibe-mogakco 작업 지침
 
-이 저장소는 대학생 온라인 모각코 프로그램 "바이브 모각코"의 공개 운영 문서를 관리한다. 코드 프로젝트가 아니라 문서 저장소다. 운영 주체는 AMC(AI Makers Community)이며, AMC의 공통 규칙은 형제 저장소 `../community`에 있다.
+이 저장소는 대학생과 취업 준비생 대상 온라인 모각코 프로그램 "바이브 모각코"의 공개 운영 문서를 관리한다. 코드 프로젝트가 아니라 문서 저장소다. 운영 주체는 AMC(AI Makers Community)이며, AMC의 공통 규칙은 형제 저장소 `../community`에 있다.
 
 ## 변경 전에 읽을 문서
 
 - `README.md`: 프로그램 요약과 문서 목록
-- `decisions/DR-0001-program-design.md`: 운영 책임자가 확정한 결정
+- `decisions/`: 운영 책임자가 확정한 결정 (DR-0001 운영 방식, DR-0002 지원 접수)
 - `docs/open-items.md`: 아직 결정하지 않은 사항
 - `docs/privacy.md`: 이 저장소에 올리면 안 되는 정보
 
@@ -16,7 +16,8 @@
 3. 운영 책임자가 새로 결정한 사항은 해당 문서를 고치고, `docs/open-items.md`에서 그 항목을 지우고, `decisions/`에 기록한다.
 4. 같은 규칙을 여러 문서에 반복해서 쓰지 않는다. 출석과 수료 기준의 정본은 `docs/program.md`, 날짜의 정본은 `cohorts/<기수>/README.md`다. 다른 문서는 정본을 링크한다.
 5. 커밋의 작성자와 committer 이메일은 GitHub noreply 주소를 쓴다. 문서 검사가 전체 이력의 이메일을 확인한다.
-6. 마크다운 본문에 물결표를 쓰지 않는다. 범위는 `20:00-22:00`처럼 붙임표로 쓴다.
+6. `scripts/create_application_form.gs`의 `CONTACT_EMAIL`에는 자리표시자만 커밋한다. 문의 이메일 주소는 폼에만 적는다.
+7. 마크다운 본문에 물결표를 쓰지 않는다. 범위는 `20:00-22:00`처럼 붙임표로 쓴다.
 
 ## 검사
 
