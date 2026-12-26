@@ -55,6 +55,10 @@
 
  단톡방 초대 링크는 이 저장소에 올리지 않으며, 선발된 참가자에게 개별로 알립니다.
 
+## 멘토 당번 신청
+
+GitHub에 로그인한 후 [멘토 당번 신청 이슈](https://github.com/ai-makers-community/vibe-mogakco/issues/6)에 가능한 날짜를 댓글로 적어 주세요.
+
 ## 질문
 
 공개해도 되는 질문은 [Discussions](../../discussions)에 남겨 주세요. 이름, 연락처, 신고 내용 같은 개인정보는 Discussions와 Issues에 쓰지 마세요.
