@@ -57,7 +57,7 @@
 
 ## 멘토 당번 신청
 
-GitHub에 로그인한 후 [멘토 당번 신청 이슈](https://github.com/ai-makers-community/vibe-mogakco/issues/6)에 가능한 날짜를 댓글로 적어 주세요.
+GitHub에 로그인한 후 [멘토 당번 신청 이슈](https://github.com/ai-makers-community/vibe-mogakco/issues/6)에 가능한 날짜를 댓글로 적어 주세요. 공개 당번표에 자동으로 반영됩니다.
 
 ## 질문
 

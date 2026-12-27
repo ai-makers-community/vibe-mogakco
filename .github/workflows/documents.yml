@@ -19,3 +19,5 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       - run: python3 scripts/check_public.py
+
+      - run: python3 -m unittest discover -s scripts -p "test_mentor_roster.py"

@@ -12,7 +12,8 @@
 | 지원서 응답 (이름, 이메일, 학교 등) | Google Forms 응답 시트 | 비공개 |
 | 출석부 | 비공개 문서 (위치 미정) | 비공개 |
 | 멘토 당번 신청 (GitHub 계정명과 희망 날짜) | [공개 신청 이슈](https://github.com/ai-makers-community/vibe-mogakco/issues/6) | 공개, 신청자 본인 댓글 |
-| 멘토 당번표 | [비공개 GitHub Project](https://github.com/orgs/ai-makers-community/projects/2) | 비공개 |
+| 공개 멘토 당번표 (신청자 GitHub 계정명과 희망 날짜) | [공개 신청 이슈](https://github.com/ai-makers-community/vibe-mogakco/issues/6) | 공개, 신청 댓글 기준 자동 집계 |
+| 확정 멘토 당번표 | [비공개 GitHub Project](https://github.com/orgs/ai-makers-community/projects/2) | 비공개 |
 | 단톡방 초대 링크, Meet 링크 | 선발된 참가자에게 개별 안내 | 비공개 |
 | 신고와 그 처리 기록 | 운영진의 비공개 경로 (미정) | 비공개 |
 
