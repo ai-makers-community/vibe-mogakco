@@ -1,0 +1,24 @@
+name: Mentor roster
+on:
+  issue_comment:
+    types: [created, edited, deleted]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: mentor-roster
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.issue.number == 6 && !github.event.issue.pull_request))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Refresh public roster
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_mentor_roster.py
